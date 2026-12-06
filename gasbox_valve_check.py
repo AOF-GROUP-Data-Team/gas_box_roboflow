@@ -26,7 +26,7 @@ SENDER_NAME = "Business Intelligence"
 MAIL_TO = [
        "w.alhanani@aofgroup.com","m.alsaghir@aofgroup.com","n.joshe@aofgroup.com","o.aljawhari@aofgroup.com","a.banafe@aofgroup.com",
     "i.mostafa@aofgroup.com","m.alghazali@aofgroup.com","s.poudel@aofgroup.com","m.emad@aofgroup.com",
-    "a.suliman@aofgroup.com","a.alarabi@aofgroup.com","s.mansuri@aofgroup.com","m.suhail@aofgroup.com","a.alghanimi@lubdasa.com"
+    "a.alarabi@aofgroup.com","s.mansuri@aofgroup.com","m.suhail@aofgroup.com","a.alghanimi@lubdasa.com"
 ]
 
 MAIL_CC = [
